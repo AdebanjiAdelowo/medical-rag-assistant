@@ -1,4 +1,4 @@
-# 05: Medical RAG Assistant with LangChain & ChromaDB
+# Medical RAG Assistant with LangChain & ChromaDB
 
 **Author:** Adebanji Oluwatimileyin Adelowo
 
@@ -57,7 +57,7 @@ Use the separate BM25 baseline to evaluate document retrieval without running
 the medical LLM or downloading model weights:
 
 ```bash
-cd 05-medical-rag-assistant
+cd medical-rag-assistant
 python run_retrieval_baseline.py \
   --documents path/to/documents.json \
   --questions path/to/heldout_questions.json \
@@ -234,3 +234,14 @@ the committed files; floating-point values agree to about 1e-15.
 **Limitations:** This measures retrieval only, not answer correctness,
 medical safety, clinical validity, or abstention quality. This research
 prototype is not a medical device and must not be used for clinical decisions.
+
+## License
+
+The code is released under the [MIT License](LICENSE). Datasets, images and model
+weights keep their own licences.
+
+## Provenance
+
+This project was first developed in [ai-projects-portfolio](https://github.com/AdebanjiAdelowo/ai-projects-portfolio).
+Commit hashes and `docs/audits` paths quoted in result records and notes refer to
+that repository.
